@@ -27,7 +27,7 @@ A full documentation is coming
 
 ## License
 
-Business Source License 1.1 — see [LICENSE](LICENSE)
+Business Source License 1.1 — see [LICENSE](LICENSE.txt)
 
 Private and non-commercial use is free.
 Commercial use requires a separate license.
