@@ -1,0 +1,43 @@
+# Secrets — niemals committen
+.env
+.env.local
+.env.production
+*.key
+*.pem
+*.p12
+
+# Datenbank
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+build/
+.next/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+
+# Docs
+CLEARANCE_MASTER.md
+docs/
+agents/
